@@ -15,15 +15,6 @@ I’m a fourth-year Data Engineering student at the Technion, focusing on machin
 - Java
 - C
 
-## My Interests
-
-I love baking.
-
-I also love coding interesting, thought provoking projects, mostly ones that take all night to run on my computer. 
-
-I’m most interested in work that actually solves problems for real people. I enjoy identifying the root cause of a challenge and building tools that make life easier, cleaner, or just more fun.
-
-My latest endeavor is to try and develop a tool (like a chrome extension/plugin) that blocks AI generated content. It'll be made with... you guessed it... MORE AI!!! (Modern problems and all that jazz)
 
 ## Contact Me
 
